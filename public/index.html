@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recruit Intel Pro | Enterprise-Grade AI Resume Intelligence</title>
+    <meta name="description" content="Deploy advanced AI to optimize your professional standing. High-impact resume analysis, ATS scoring, and executive-level rewriting.">
+    <meta name="keywords" content="AI Resume, ATS Score, Resume Optimizer, Career Consultant, Gemini AI, Recruitment Tech">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%233b82f6%22/><path d=%22M30 40H70M30 55H70M30 70H50%22 stroke=%22white%22 stroke-width=%228%22 stroke-linecap=%22round%22/></svg>">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+
+    <!-- Professional Navigation -->
+    <header class="glass sticky-header">
+        <div class="logo">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="2" y="2" width="28" height="28" rx="8" fill="url(#logo-grad)"/>
+                <defs>
+                    <linearGradient id="logo-grad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                        <stop stop-color="#3b82f6"/>
+                        <stop offset="1" stop-color="#8b5cf6"/>
+                    </linearGradient>
+                </defs>
+                <path d="M10 12H22" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                <path d="M10 17H22" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                <path d="M10 22H18" stroke="white" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+            <span>RecruitIntel<span style="color: var(--primary);">.pro</span></span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#" class="nav-link active" onclick="showView('home')">Home</a></li>
+                <li><a href="#" class="nav-link" onclick="showView('pricing')">Pricing</a></li>
+                <li><a href="#" class="nav-link" onclick="showView('analyzer')">Check Resume</a></li>
+                <li><a href="#" class="nav-link" onclick="showView('about')">About Us</a></li>
+                <li><a href="#" class="nav-link" onclick="showView('contact')">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <button class="btn-small" onclick="showView('analyzer')">Get Started</button>
+        </div>
+    </header>
+
+    <main id="app-content">
+        
+        <!-- HOME SECTION -->
+        <section id="home-view" class="view-section active">
+            <div class="hero" data-aos="fade-up">
+                <div class="ai-badge">Trusted by Industry Professionals</div>
+                <h1>The Gold Standard in <br><span>Resume Intelligence.</span></h1>
+                <p>Leverage enterprise-grade AI to analyze, refine, and optimize your professional standing in minutes. Designed for executive and technical talent.</p>
+                <div class="hero-btns">
+                    <button class="btn-primary" onclick="showView('analyzer')">Analyze Your Resume</button>
+                    <button class="btn-secondary" onclick="showView('about')">Learn More</button>
+                </div>
+            </div>
+
+            <div class="features-grid container" data-aos="fade-up">
+                <div class="feature-card glass">
+                    <div class="icon">🎯</div>
+                    <h3>ATS Precision</h3>
+                    <p>Engineered to bypass complex filtering systems with deep semantic keyword mapping.</p>
+                </div>
+                <div class="feature-card glass">
+                    <div class="icon">⚡</div>
+                    <h3>AI Optimization</h3>
+                    <p>Dynamic rewriting using Gemini Pro to match high-standard professional benchmarks.</p>
+                </div>
+                <div class="feature-card glass">
+                    <div class="icon">📊</div>
+                    <h3>Market Insights</h3>
+                    <p>Real-time data on industry demand, role matching, and compensation trends.</p>
+                </div>
+            </div>
+
+            <!-- Testimonials -->
+            <div class="testimonials container" data-aos="fade-up">
+                <div class="section-title" style="text-align: center; margin-top: 6rem;">
+                    <div class="ai-badge">User Success</div>
+                    <h2>Elite Professionals Trust Us</h2>
+                </div>
+                <div class="card-grid" style="margin-top: 3rem;">
+                    <div class="glass main-card">
+                        <p style="font-style: italic;">"RecruitIntel.pro helped me identify key semantic gaps in my resume. I secured 3 interviews within a week of applying the AI optimization phrases."</p>
+                        <h5 style="margin-top: 1.5rem;">— Senior DevOps Engineer, AWS</h5>
+                    </div>
+                    <div class="glass main-card">
+                        <p style="font-style: italic;">"The highlight-based feedback is infinitely better than generic advice. It told me exactly what was 'bad' and how to fix it for a target VP role."</p>
+                        <h5 style="margin-top: 1.5rem;">— VP of Product, FinTech Startup</h5>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRICING SECTION -->
+        <section id="pricing-view" class="view-section container">
+            <div class="hero-mini" data-aos="fade-up">
+                <div class="ai-badge">Clear Value</div>
+                <h2>Enterprise Pricing</h2>
+                <p>Choose the level of intelligence that fits your career goals.</p>
+            </div>
+            <div class="card-grid" data-aos="fade-up">
+                <div class="glass main-card">
+                    <h3>Candidate Free</h3>
+                    <div style="font-size: 2.5rem; font-weight: 800; margin: 1rem 0;">$0 <small style="font-size: 1rem; font-weight: 400; opacity: 0.6;">/mo</small></div>
+                    <ul class="check-list">
+                        <li>Basic ATS Score</li>
+                        <li>General Structure Feedback</li>
+                        <li>1 Analysis per Day</li>
+                    </ul>
+                    <button class="btn-secondary" style="width: 100%; margin-top: 2rem;" onclick="showView('analyzer')">Try for Free</button>
+                </div>
+                <div class="glass main-card" style="border-color: var(--primary); transform: scale(1.05);">
+                    <div class="ai-badge" style="position: absolute; top: -12px; right: 20px;">Most Popular</div>
+                    <h3>Pro Optimizer</h3>
+                    <div style="font-size: 2.5rem; font-weight: 800; margin: 1rem 0; color: var(--primary);">$19 <small style="font-size: 1rem; font-weight: 400; color: var(--text-muted);">/mo</small></div>
+                    <ul class="check-list">
+                        <li>Detailed Good/Bad Highlights</li>
+                        <li>ATS Optimization Phrases</li>
+                        <li>Full AI Resume Rewrite</li>
+                        <li>Unlimited Scans</li>
+                    </ul>
+                    <button class="btn-primary" style="width: 100%; margin-top: 2rem;">Upgrade to Pro</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ANALYZER SECTION -->
+        <section id="analyzer-view" class="view-section active">
+            <div class="analyzer-layout">
+                <!-- Sidebar content (Upload & Highlights) -->
+                <div class="analyzer-sidebar glass" data-aos="fade-right">
+                    <h2 style="font-size: 1.5rem; margin-bottom: 2rem;">Resume ATS Check</h2>
+                    
+                    <div id="upload-panel">
+                        <div class="upload-box" id="upload-box-area">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin: 0 auto 10px; display: block; color: var(--primary);">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="17 8 12 3 7 8"></polyline>
+                                <line x1="12" y1="3" x2="12" y2="15"></line>
+                            </svg>
+                            <span style="font-size: 0.9rem; color: var(--text-muted);">New Upload</span>
+                            <input type="file" id="resume-file" accept=".pdf" style="opacity:0; position:absolute; inset:0; cursor:pointer;" onchange="runAnalysis()">
+                        </div>
+                        <div id="loading" style="display: none; margin-top: 1.5rem;">
+                            <div class="spinner"></div>
+                            <p style="text-align: center; color: var(--primary); font-size: 0.9rem;">Processing Document...</p>
+                        </div>
+                    </div>
+
+                    <div id="sidebar-results" style="display: none; margin-top: 2rem;">
+                        <div class="score-overall-box">
+                            <div style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 0.5rem; display: flex; justify-content: space-between; align-items: center;">
+                                <span>Your Score</span>
+                                <span class="issues-pill" id="total-issues">0 Issues</span>
+                            </div>
+                            <div style="font-size: 3rem; font-weight: 800; color: #fff; line-height: 1;"><span id="total-score">0</span><span style="font-size: 1.5rem; color: var(--text-muted);">/100</span></div>
+                        </div>
+
+                        <ul class="nav-categories" id="nav-categories-list">
+                            <!-- Injected JS side-nav -->
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Main Content (Detailed Issues) -->
+                <div class="analyzer-main data-aos="fade-up"">
+                    <div id="intro-placeholder">
+                        <h2 style="margin-bottom: 1rem;">Unlock Full Report</h2>
+                        <p style="color: var(--text-muted);">Upload a document on the left to receive a comprehensive ATS evaluation.</p>
+                    </div>
+
+                    <div id="results-section" style="display: none;">
+                        <div id="results-container">
+                            <!-- Injected JS detailed results -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about-view" class="view-section container">
+            <div class="hero-mini" data-aos="fade-up">
+                <h2>Our Mission</h2>
+                <p>Equipping the modern workforce with elite-tier performance tools.</p>
+            </div>
+            <div class="about-grid" data-aos="fade-up">
+                <div class="glass about-card">
+                    <h3>Enterprise Tech</h3>
+                    <p>We combine Google's Gemini models with advanced Vector NLP to provide the most accurate resume analysis on the market.</p>
+                </div>
+                <div class="glass about-card">
+                    <h3>Professional Driven</h3>
+                    <p>Designed for seasoned professionals, our platform focuses on results, quantifiable impact, and executive-level wording.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact-view" class="view-section container">
+            <div class="hero-mini" data-aos="fade-up">
+                <h2>Inquiry Center</h2>
+                <p>Connect with our technical or sales teams.</p>
+            </div>
+            <div class="glass contact-card" data-aos="fade-up">
+                <form id="contact-form" onsubmit="handleInquiry(event)">
+                    <div class="card-grid">
+                        <div class="input-group">
+                            <label>Full Name</label>
+                            <input type="text" name="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Email Address</label>
+                            <input type="text" name="email" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label>Message Focus</label>
+                        <select name="focus">
+                            <option>Technical Support</option>
+                            <option>Enterprise Solutions</option>
+                            <option>Feedback</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label>Detailed Inquiry</label>
+                        <textarea name="message" rows="4" placeholder="How can we assist?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary" style="max-width: 200px;">Send Inquiry</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="official-footer container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="logo">RecruitIntel.pro</div>
+                <p style="margin-top: 1rem; color: var(--text-muted); font-size: 0.9rem;">Building the future of recruitment intelligence with generative AI.</p>
+            </div>
+            <div class="footer-col" style="text-align: right;">
+                <p>© 2026 Recruit Intel Pro. All rights reserved.</p>
+                <div style="margin-top: 1rem; color: var(--text-muted); font-size: 0.8rem;">
+                    Privacy Policy | Terms of Service | Enterprise Licensing
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init({ duration: 1000, once: true, easing: 'ease-out-cubic' });
+    </script>
+</body>
+</html>

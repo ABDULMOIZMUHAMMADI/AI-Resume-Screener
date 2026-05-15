@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+.env
+recruitment_intel.db
+.pytest_cache/
+inquiries.log
+.gemini/
